@@ -1,0 +1,20 @@
+# Environment variables (sensitive API keys)
+.env
+
+# Database
+*.sqlite3
+instance/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# VS Code settings
+.vscode/
